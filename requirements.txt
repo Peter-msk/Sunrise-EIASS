@@ -1,0 +1,14 @@
+# Runtime/build baseline: CPython 3.12 x64
+PyQt5==5.15.11
+PyQt5-Qt5==5.15.2
+PyQt5-sip==12.18.0
+PyQtWebEngine==5.15.7
+PyQtWebEngine-Qt5==5.15.2
+requests==2.32.5
+urllib3==2.7.0
+beautifulsoup4==4.14.3
+aiohttp==3.13.3
+aiofiles==24.1.0
+PyMuPDF==1.26.7
+PyInstaller==6.21.0
+pyinstaller-hooks-contrib==2026.6
